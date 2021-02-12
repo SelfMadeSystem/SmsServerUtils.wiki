@@ -1,5 +1,7 @@
 # Evaluator
 
+The evaluator isn't smart. Please explicitly specify the order of operations using parentheses `()` as much as possible. Thanks.
+
 ENUM_NAME("format", priority, INPUT_ONE_TYPE, INPUT_TWO_TYPE [...], RETURN_TYPE) // Further description
 
 priority defaults to 0 if not present.
